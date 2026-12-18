@@ -2,38 +2,81 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:be185d,50:ec4899,100:831843&height=200&section=header&text=HARSHINI%20V%20S&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Technology%20Explorer&descAlignY=65&descSize=16&descColor=ffffff"/>
 
-# Hey, I'm Harshini V S 👋
+<div align="center">
 
-### Full-Stack Developer | AI Enthusiast | Technology Explorer
+# 👩‍💻 HARSHINI V S
 
-Building modern applications, exploring intelligent technologies, and transforming ideas into real-world solutions. 🚀
+### Full-Stack Developer • AI Enthusiast • Technology Explorer
 
-<img src="https://komarev.com/ghpvc/?username=Harshinisasikumar&label=PROFILE%20VIEWS&color=ec4899&style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/followers/Harshinisasikumar?label=Followers&style=for-the-badge&color=ec4899&labelColor=181717"/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Harshini-181717?style=for-the-badge&logo=github)](https://github.com/Harshinisasikumar)
+Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
 
 </div>
 
----
+<br>
 
-# 👩‍💻 About Me
+<table>
+<tr>
+<td width="35%" align="center" valign="top">
 
-Hello! I'm **Harshini V S**, a technology enthusiast passionate about software development, Artificial Intelligence, and building innovative digital solutions.
+### HARSHINI V S
 
-I enjoy exploring different areas of technology, developing web applications, solving programming challenges, and continuously improving my technical skills.
+<br>
 
-### My Interests
+ Full-Stack Development
 
--  Full-Stack Web Development
--  Artificial Intelligence
--  Machine Learning
--  Computer Vision
--  Internet of Things (IoT)
--  Backend Development
--  Real-World Application Development
--  AI-Assisted Development
+ Artificial Intelligence
+
+ Machine Learning
+
+ Computer Vision
+
+ IoT & Embedded Systems
+
+<br>
+
+**Academic Contribution**
+
+📖 Anthology Co-Compiler
+
+**Certifications**
+
+🎓 Google AI Specialization
+
+</td>
+
+<td width="65%" valign="top">
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                       HARSHINI V S                           │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  Languages       HTML • CSS • JavaScript                     │
+│                  Python • Java                               │
+│                                                              │
+│  Frontend        React • Bootstrap                           │
+│                                                              │
+│  Backend         FastAPI • Node.js                           │
+│                                                              │
+│  Database        MongoDB • PostgreSQL                        │
+│                                                              │
+│  AI / ML         Artificial Intelligence                     │
+│                  Machine Learning • Computer Vision          │
+│                                                              │
+│  IoT             ESP32 • Arduino • MQTT                      │
+│                                                              │
+│  Tools           Git • GitHub • VS Code                      │
+│                                                              │
+│  Deployment      Vercel • Render                             │
+│                                                              │
+│  Interests       Full-Stack • AI • IoT                       │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
