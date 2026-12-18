@@ -1,115 +1,75 @@
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=ffffff,fff0f6,fbcfe8,ec4899,be185d&height=180&section=header&text=Harshini%20V%20S&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Aspiring%20Developer%20%7C%20Technology%20Enthusiast&descAlignY=65&descSize=17&descColor=ffffff](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=ffffff,fff0f6,fbcfe8,ec4899,be185d\&height=180\&section=header\&text=Harshini%20V%20S\&fontSize=48\&fontColor=ffffff\&animation=twinkling\&fontAlignY=38\&desc=Aspiring%20Developer%20%7C%20Technology%20Enthusiast\&descAlignY=65\&descSize=17\&descColor=ffffff)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:be185d&height=180&section=header&text=Harshini%20V%20S&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38"/>
 
-\<br>
+<br>
 
 # Hey, I'm Harshini V S 👋
 
-\<img src="[https://komarev.com/ghpvc/?username=Harshinisasikumar&label=Profile%20Views&color=ec4899&style=for-the-badge](https://komarev.com/ghpvc/?username=Harshinisasikumar\&label=Profile%20Views\&color=ec4899\&style=for-the-badge)" />
+<img src="https://komarev.com/ghpvc/?username=Harshinisasikumar&label=Profile%20Views&color=ec4899&style=for-the-badge"/>
 
-\<br>\<br>
-
-
-
-\</div>
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-Hello! I'm **Harshini V S**, an enthusiastic learner passionate about technology, programming, and building creative solutions.
+Hello! I'm **Harshini V S**, passionate about technology, programming and building creative solutions.
 
-- 🌱 Currently exploring software development.
-- 💻 Interested in programming and technology.
-- 🚀 Passionate about learning new skills.
-- 🎯 Focused on personal and professional growth.
-- 🤝 Interested in collaborating on exciting projects.
+- 🌱 Exploring software development.
+- 💻 Interested in programming.
+- 🚀 Learning new technologies.
+- 🎯 Focused on continuous improvement.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-### 💻 Programming Languages
+### Programming Languages
 
-\<!-- Add your programming languages here -->
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### 🌐 Web Development
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### 🔧 Tools
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
 
 ## 🚀 My Projects
 
-\<!-- Add your actual project details here -->
-
-| Project       | Description                         | Technologies  |
-| ------------- | ----------------------------------- | ------------- |
-| DSA-Leetcode  | Coding practice and problem solving | Programming   |
-| Saathi        | Personal development project        | To be updated |
-| PulseFit      | Fitness-related development project | To be updated |
-| BakeryWebsite | Website development project         | To be updated |
-
----
-
-## 📚 Currently Learning
-
-- Programming Fundamentals
-- Data Structures and Algorithms
-- Web Development
-- Problem Solving
-- Git & GitHub
+| Project | Description |
+|---|---|
+| DSA-Leetcode | Coding practice |
+| Saathi | Development project |
+| PulseFit | Fitness project |
+| BakeryWebsite | Website development |
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Harshinisasikumar&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Harshinisasikumar\&show_icons=true\&theme=radical\&hide_border=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshinisasikumar&show_icons=true&theme=radical&hide_border=true"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Harshinisasikumar&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshinisasikumar\&layout=compact\&theme=radical\&hide_border=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshinisasikumar&layout=compact&theme=radical&hide_border=true"/>
 
-\<br>\<br>
+<br><br>
 
-\<img width="60%" src="[https://streak-stats.demolab.com?user=Harshinisasikumar&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=Harshinisasikumar\&theme=radical\&hide_border=true)"/>
+<img width="60%" src="https://streak-stats.demolab.com?user=Harshinisasikumar&theme=radical&hide_border=true"/>
 
-\</div>
-
----
-
-## 📈 Contribution Activity
-
-\<div align="center">
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Harshinisasikumar&theme=redical&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Harshinisasikumar\&theme=redical\&hide_border=true)"/>
-
-\</div>
+</div>
 
 ---
 
 ## 🎯 My Goal
 
-To continuously learn, improve my technical abilities, build meaningful projects, and grow as a technology professional.
-
-> Learn. Build. Improve. Succeed. 🚀
+Learn. Build. Improve. Succeed. 🚀
 
 ---
 
-## 📫 Connect With Me
+<div align="center">
 
-\<div align="center">
+### KEEP LEARNING • KEEP BUILDING • KEEP GROWING
 
-
-\</div>
-
----
-
-\<div align="center">
-
-### ✨ KEEP LEARNING • KEEP BUILDING • KEEP GROWING
-
-*"Every expert was once a beginner."*
-
-\</div>
+</div>
