@@ -14,13 +14,13 @@ Building modern applications, exploring intelligent technologies, and transformi
 
 [![GitHub](https://img.shields.io/badge/GitHub-Harshini-181717?style=for-the-badge&logo=github)](https://github.com/Harshinisasikumar)
 
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshinisasikumar75@gmail.com)
-
 </div>
 
 ---
 
 <div align="center">
+
+\<div align="center">
 
 # 👩‍💻 HARSHINI V S
 
@@ -28,77 +28,58 @@ Building modern applications, exploring intelligent technologies, and transformi
 
 Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
 
-</div>
+\</div>
 
-<br>
+\<br>
 
-<table>
-<tr>
-<td width="45%" align="center" valign="top">
+\<table width="100%"> \<tr> \<td width="50%" valign="top">
 
-### HARSHINI V S
+## 👩‍💻 About Me
 
-**Full-Stack Developer**
+**HARSHINI V S**
 
-<br>
+Full-Stack Developer
 
-Full-Stack Development
+### 🎯 Technical Interests
 
-Artificial Intelligence
+- Full-Stack Development
+- Artificial Intelligence
+- Machine Learning
+- Computer Vision
+- IoT & Embedded Systems
 
-Machine Learning
+### 📖 Academic Contribution
 
-Computer Vision
+- Anthology Co-Compiler
 
-IoT & Embedded Systems
+### 🎓 Certifications
 
-<br>
+- Google AI Specialization
 
-**Academic Contribution**
+\</td>
 
-📖 Anthology Co-Compiler
+\<td width="50%" valign="top">
 
-**Certifications**
+## 🛠️ Technical Profile
 
-🎓 Google AI Specialization
+| Category   | Technologies                          |
+| ---------- | ------------------------------------- |
+| Languages  | HTML, CSS, JavaScript, Python, Java   |
+| Frontend   | React, Bootstrap                      |
+| Backend    | FastAPI, Node.js                      |
+| Database   | MongoDB, PostgreSQL                   |
+| AI / ML    | AI, Machine Learning, Computer Vision |
+| IoT        | ESP32, Arduino, MQTT                  |
+| Tools      | Git, GitHub, VS Code                  |
+| Deployment | Vercel, Render                        |
 
-</td>
-
-<td width="65%" valign="top">
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                       HARSHINI V S                           │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  Languages       HTML • CSS • JavaScript                     │
-│                  Python • Java                               │
-│                                                              │
-│  Frontend        React • Bootstrap                           │
-│                                                              │
-│  Backend         FastAPI • Node.js                           │
-│                                                              │
-│  Database        MongoDB • PostgreSQL                        │
-│                                                              │
-│  AI / ML         Artificial Intelligence                     │
-│                  Machine Learning • Computer Vision          │
-│                                                              │
-│  IoT             ESP32 • Arduino • MQTT                      │
-│                                                              │
-│  Tools           Git • GitHub • VS Code                      │
-│                                                              │
-│  Deployment      Vercel • Render                             │
-│                                                              │
-│  Interests       Full-Stack • AI • IoT                       │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
+
+
 
 # 🛠️ Technical Skills
 
