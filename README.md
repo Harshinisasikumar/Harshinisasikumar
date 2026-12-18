@@ -28,8 +28,6 @@ Building modern applications, exploring intelligent technologies, and transformi
 
 Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
 
-</div>
-
 <br>
 
 <table>
