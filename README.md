@@ -20,22 +20,83 @@ Building modern applications, exploring intelligent technologies, and transformi
 
 ---
 
-# 👩‍💻 About Me
+<div align="center">
 
-Hello! I'm **Harshini V S**, a technology enthusiast passionate about software development, Artificial Intelligence, and building innovative digital solutions.
+# 👩‍💻 HARSHINI V S
 
-I enjoy exploring different areas of technology, developing web applications, solving programming challenges, and continuously improving my technical skills.
+### Full-Stack Developer • AI Enthusiast • Technology Explorer
 
-### My Interests
+Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
 
-- 💻 Full-Stack Web Development
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 👁️ Computer Vision
-- 📡 Internet of Things (IoT)
-- ⚙️ Backend Development
-- 🚀 Real-World Application Development
-- 💡 AI-Assisted Development
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="35%" align="center" valign="top">
+
+### HARSHINI V S
+
+**Full-Stack Developer**
+
+<br>
+
+🎯 Full-Stack Development
+
+🤖 Artificial Intelligence
+
+🧠 Machine Learning
+
+👁️ Computer Vision
+
+📡 IoT & Embedded Systems
+
+<br>
+
+**Academic Contribution**
+
+📖 Anthology Co-Compiler
+
+**Certifications**
+
+🎓 Google AI Specialization
+
+</td>
+
+<td width="65%" valign="top">
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                       HARSHINI V S                           │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  Languages       HTML • CSS • JavaScript                     │
+│                  Python • Java                               │
+│                                                              │
+│  Frontend        React • Bootstrap                           │
+│                                                              │
+│  Backend         FastAPI • Node.js                           │
+│                                                              │
+│  Database        MongoDB • PostgreSQL                        │
+│                                                              │
+│  AI / ML         Artificial Intelligence                     │
+│                  Machine Learning • Computer Vision          │
+│                                                              │
+│  IoT             ESP32 • Arduino • MQTT                      │
+│                                                              │
+│  Tools           Git • GitHub • VS Code                      │
+│                                                              │
+│  Deployment      Vercel • Render                             │
+│                                                              │
+│  Interests       Full-Stack • AI • IoT                       │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
