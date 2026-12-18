@@ -14,105 +14,31 @@ Building modern applications, exploring intelligent technologies, and transformi
 
 [![GitHub](https://img.shields.io/badge/GitHub-Harshini-181717?style=for-the-badge&logo=github)](https://github.com/Harshinisasikumar)
 
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshinisasikumar75@gmail.com)
+
 </div>
 
 ---
 
-<div align="center">
+# 👩‍💻 About Me
 
-\<div align="center">
+Hello! I'm **Harshini V S**, a technology enthusiast passionate about software development, Artificial Intelligence, and building innovative digital solutions.
 
-# 👩‍💻 HARSHINI V S
+I enjoy exploring different areas of technology, developing web applications, solving programming challenges, and continuously improving my technical skills.
 
-### Full-Stack Developer • AI Enthusiast • Technology Explorer
+### My Interests
 
-Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
-
-\</div>
-
-\<br>
-
-\<table width="100%"> \<tr> \<td width="50%" valign="top">
-
-<div align="center">
-
-# 👩‍💻 HARSHINI V S
-
-### Full-Stack Developer • AI Enthusiast • Technology Explorer
-
-Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
-
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="35%" align="center" valign="top">
-
-### HARSHINI V S
-
-**Full-Stack Developer**
-
-<br>
-
-🎯 Full-Stack Development
-
-🤖 Artificial Intelligence
-
-🧠 Machine Learning
-
-👁️ Computer Vision
-
-📡 IoT & Embedded Systems
-
-<br>
-
-**Academic Contribution**
-
-📖 Anthology Co-Compiler
-
-**Certifications**
-
-🎓 Google AI Specialization
-
-</td>
-
-<td width="65%" valign="top">
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                       HARSHINI V S                           │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  Languages       HTML • CSS • JavaScript                     │
-│                  Python • Java                               │
-│                                                              │
-│  Frontend        React • Bootstrap                           │
-│                                                              │
-│  Backend         FastAPI • Node.js                           │
-│                                                              │
-│  Database        MongoDB • PostgreSQL                        │
-│                                                              │
-│  AI / ML         Artificial Intelligence                     │
-│                  Machine Learning • Computer Vision          │
-│                                                              │
-│  IoT             ESP32 • Arduino • MQTT                      │
-│                                                              │
-│  Tools           Git • GitHub • VS Code                      │
-│                                                              │
-│  Deployment      Vercel • Render                             │
-│                                                              │
-│  Interests       Full-Stack • AI • IoT                       │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
+- 💻 Full-Stack Web Development
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- 👁️ Computer Vision
+- 📡 Internet of Things (IoT)
+- ⚙️ Backend Development
+- 🚀 Real-World Application Development
+- 💡 AI-Assisted Development
 
 ---
+
 # 🛠️ Technical Skills
 
 ## 💻 Programming Languages
@@ -237,6 +163,7 @@ A website development project focused on creating an online presence for a baker
 
 ## The Future of Memory and Identity in a Digital World
 
+**Compiler:** P. Harisiva  
 **Co-Compiler:** V. S. Harshini
 
 A collaborative anthology exploring the relationship between memory, identity, and digital technology.
