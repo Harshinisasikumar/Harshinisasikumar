@@ -14,93 +14,29 @@ Building modern applications, exploring intelligent technologies, and transformi
 
 [![GitHub](https://img.shields.io/badge/GitHub-Harshini-181717?style=for-the-badge&logo=github)](https://github.com/Harshinisasikumar)
 
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshinisasikumar75@gmail.com)
-
 </div>
 
 ---
 
-<div align="center">
+# 👩‍💻 About Me
 
-<div align="center">
+Hello! I'm **Harshini V S**, a technology enthusiast passionate about software development, Artificial Intelligence, and building innovative digital solutions.
 
-# 👩‍💻 HARSHINI V S
+I enjoy exploring different areas of technology, developing web applications, solving programming challenges, and continuously improving my technical skills.
 
-### Full-Stack Developer • AI Enthusiast • Technology Explorer
+### My Interests
 
-Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
-
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="35%" align="center" valign="top">
-
-### HARSHINI V S
-
-**Full-Stack Developer**
-
-<br>
-
-🎯 Full-Stack Development
-
-🤖 Artificial Intelligence
-
-🧠 Machine Learning
-
-👁️ Computer Vision
-
-📡 IoT & Embedded Systems
-
-<br>
-
-**Academic Contribution**
-
-📖 Anthology Co-Compiler
-
-**Certifications**
-
-🎓 Google AI Specialization
-
-</td>
-
-<td width="65%" valign="top">
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                       HARSHINI V S                           │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  Languages       HTML • CSS • JavaScript                     │
-│                  Python • Java                               │
-│                                                              │
-│  Frontend        React • Bootstrap                           │
-│                                                              │
-│  Backend         FastAPI • Node.js                           │
-│                                                              │
-│  Database        MongoDB • PostgreSQL                        │
-│                                                              │
-│  AI / ML         Artificial Intelligence                     │
-│                  Machine Learning • Computer Vision          │
-│                                                              │
-│  IoT             ESP32 • Arduino • MQTT                      │
-│                                                              │
-│  Tools           Git • GitHub • VS Code                      │
-│                                                              │
-│  Deployment      Vercel • Render                             │
-│                                                              │
-│  Interests       Full-Stack • AI • IoT                       │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
+-  Full-Stack Web Development
+-  Artificial Intelligence
+-  Machine Learning
+-  Computer Vision
+-  Internet of Things (IoT)
+-  Backend Development
+-  Real-World Application Development
+-  AI-Assisted Development
 
 ---
+
 # 🛠️ Technical Skills
 
 ## 💻 Programming Languages
@@ -133,11 +69,6 @@ Building modern web applications, exploring Artificial Intelligence, and turning
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C2D91?style=for-the-badge)
 
-## 📡 IoT & Embedded Systems
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge)
 
 ## 🔧 Tools & Deployment
 
@@ -232,18 +163,18 @@ A collaborative anthology exploring the relationship between memory, identity, a
 
 ### Key Themes
 
-- 🧠 Memory Augmentation
-- 💾 Digital Afterlife
-- 🤖 Artificial Memory
-- 🌐 Online Identity
-- 🔮 Future of Digital Technology
+-  Memory Augmentation
+-  Digital Afterlife
+-  Artificial Memory
+-  Online Identity
+-  Future of Digital Technology
 
 ### My Contribution
 
-- 📚 Served as Co-Compiler of the anthology.
-- ✍️ Participated in the collaborative anthology initiative.
-- 📂 Contributed to organizing and compiling anthology content.
-- 🤝 Collaborated on bringing together ideas about technology, memory, and identity.
+-  Served as Co-Compiler of the anthology.
+-  Participated in the collaborative anthology initiative.
+-  Contributed to organizing and compiling anthology content.
+-  Collaborated on bringing together ideas about technology, memory, and identity.
 
 **Languages:** English / Tamil
 
@@ -267,9 +198,6 @@ Completed Google AI learning and specialization courses.
 
 **Platform:** Google
 
-## 🪟 Microsoft Applied Skills
-
-Practical technology learning and skill development through Microsoft Applied Skills programs.
 
 ## 🏅 Academic & Technical Contributions
 
