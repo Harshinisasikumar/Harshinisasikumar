@@ -2,23 +2,19 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:be185d,50:ec4899,100:831843&height=200&section=header&text=HARSHINI%20V%20S&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Technology%20Explorer&descAlignY=65&descSize=16&descColor=ffffff"/>
 
-<br>
-
 # Hey, I'm Harshini V S 👋
 
 ### Full-Stack Developer | AI Enthusiast | Technology Explorer
 
 Building modern applications, exploring intelligent technologies, and transforming ideas into real-world solutions. 🚀
 
-<br>
+<img src="https://komarev.com/ghpvc/?username=Harshinisasikumar&label=PROFILE%20VIEWS&color=ec4899&style=for-the-badge"/>
 
-<img src="https://komarev.com/ghpvc/?username=Harshinisasikumar&label=PROFILE%20VIEWS&color=ec4899&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/Harshinisasikumar?label=Followers&style=for-the-badge&color=ec4899&labelColor=181717"/>
 
-<img src="https://img.shields.io/github/followers/Harshinisasikumar?label=Followers&style=for-the-badge&color=ec4899&labelColor=181717" />
+[![GitHub](https://img.shields.io/badge/GitHub-Harshini-181717?style=for-the-badge&logo=github)](https://github.com/Harshinisasikumar)
 
-<br><br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Harshini-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harshinisasikumar)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshinisasikumar75@gmail.com)
 
 </div>
 
@@ -61,7 +57,6 @@ I enjoy exploring different areas of technology, developing web applications, so
 
 ## ⚙️ Backend Development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
@@ -102,7 +97,7 @@ I enjoy exploring different areas of technology, developing web applications, so
 
 ### 💻 DSA-Leetcode
 
-A programming practice repository focused on developing problem-solving skills and strengthening Data Structures and Algorithms knowledge.
+A programming practice repository focused on problem-solving skills and Data Structures and Algorithms.
 
 **Focus Areas**
 
@@ -116,14 +111,14 @@ A programming practice repository focused on developing problem-solving skills a
 
 ### 🤝 Saathi
 
-A software development project.
+A software development project focused on building practical digital solutions.
 
 **Focus Areas**
 
 - Application Development
 - Programming
 - Problem Solving
-- Software Engineering
+- Software Development
 
 </td>
 </tr>
@@ -164,36 +159,76 @@ A website development project focused on creating an online presence for a baker
 
 ---
 
+# 📖 Anthology Project
+
+## The Future of Memory and Identity in a Digital World
+
+**Compiler:** P. Harisiva  
+**Co-Compiler:** V. S. Harshini
+
+A collaborative anthology exploring the relationship between memory, identity, and digital technology.
+
+### Key Themes
+
+- 🧠 Memory Augmentation
+- 💾 Digital Afterlife
+- 🤖 Artificial Memory
+- 🌐 Online Identity
+- 🔮 Future of Digital Technology
+
+### My Contribution
+
+- 📚 Served as Co-Compiler of the anthology.
+- ✍️ Participated in the collaborative anthology initiative.
+- 📂 Contributed to organizing and compiling anthology content.
+- 🤝 Collaborated on bringing together ideas about technology, memory, and identity.
+
+**Languages:** English / Tamil
+
+---
+
+# 🏆 Certifications & Achievements
+
+## 🤖 Google AI Specialization
+
+Completed Google AI learning and specialization courses.
+
+### Learning Areas
+
+- AI Fundamentals
+- AI for Brainstorming and Planning
+- AI for Research and Insights
+- AI for Writing and Communicating
+- AI for Content Creation
+- AI for Data Analysis
+- AI for App Building
+
+**Platform:** Google
+
+## 🪟 Microsoft Applied Skills
+
+Practical technology learning and skill development through Microsoft Applied Skills programs.
+
+## 🏅 Academic & Technical Contributions
+
+- 📖 Anthology Co-Compiler – The Future of Memory and Identity in a Digital World.
+- 🎓 Google AI learning certifications.
+- 💻 Full-Stack Development Projects.
+- 🤖 Exploring Artificial Intelligence and Emerging Technologies.
+
+---
+
 # 🧠 Areas of Technical Interest
 
-| Domain | Areas |
+| Domain | Technologies |
 |---|---|
-| Frontend | React, HTML, CSS, JavaScript |
+| Frontend | HTML, CSS, JavaScript, React |
 | Backend | Python, FastAPI, Node.js |
 | Database | MongoDB, PostgreSQL |
-| AI / ML | Machine Learning, AI |
+| AI / ML | Artificial Intelligence, Machine Learning |
 | Computer Vision | Image Processing, Visual AI |
 | IoT | ESP32, Arduino, MQTT |
 | Software Development | Application Development, API Integration |
-
----
-
-# 🎓 Education
-
-Interested in continuously developing technical knowledge through academic learning, practical projects, and professional development.
-
----
-
-# 📜 Certifications & Professional Learning
-
-Continuously learning through technology platforms and professional development programs.
-
-- Programming and Software Development
-- Artificial Intelligence
-- Machine Learning
-- Web Development
-- Cloud Technologies
-- Technical Skill Development
 
 ---
 
@@ -279,6 +314,8 @@ I believe every project is an opportunity to learn, every challenge is an opport
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Harshinisasikumar-181717?style=for-the-badge&logo=github)](https://github.com/Harshinisasikumar)
+
+[![Email](https://img.shields.io/badge/Gmail-harshinisasikumar75%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshinisasikumar75@gmail.com)
 
 </div>
 
