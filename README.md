@@ -34,53 +34,85 @@ Building modern web applications, exploring Artificial Intelligence, and turning
 
 \<table width="100%"> \<tr> \<td width="50%" valign="top">
 
-## 👩‍💻 About Me
+<div align="center">
 
-**HARSHINI V S**
+# 👩‍💻 HARSHINI V S
 
-Full-Stack Developer
+### Full-Stack Developer • AI Enthusiast • Technology Explorer
 
-### 🎯 Technical Interests
+Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
 
-- Full-Stack Development
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- IoT & Embedded Systems
+</div>
 
-### 📖 Academic Contribution
+<br>
 
-- Anthology Co-Compiler
+<table>
+<tr>
+<td width="35%" align="center" valign="top">
 
-### 🎓 Certifications
+### HARSHINI V S
 
-- Google AI Specialization
+**Full-Stack Developer**
 
-\</td>
+<br>
 
-\<td width="50%" valign="top">
+🎯 Full-Stack Development
 
-## 🛠️ Technical Profile
+🤖 Artificial Intelligence
 
-| Category   | Technologies                          |
-| ---------- | ------------------------------------- |
-| Languages  | HTML, CSS, JavaScript, Python, Java   |
-| Frontend   | React, Bootstrap                      |
-| Backend    | FastAPI, Node.js                      |
-| Database   | MongoDB, PostgreSQL                   |
-| AI / ML    | AI, Machine Learning, Computer Vision |
-| IoT        | ESP32, Arduino, MQTT                  |
-| Tools      | Git, GitHub, VS Code                  |
-| Deployment | Vercel, Render                        |
+🧠 Machine Learning
 
-\</td>
-\</tr>
-\</table>
+👁️ Computer Vision
+
+📡 IoT & Embedded Systems
+
+<br>
+
+**Academic Contribution**
+
+📖 Anthology Co-Compiler
+
+**Certifications**
+
+🎓 Google AI Specialization
+
+</td>
+
+<td width="65%" valign="top">
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                       HARSHINI V S                           │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  Languages       HTML • CSS • JavaScript                     │
+│                  Python • Java                               │
+│                                                              │
+│  Frontend        React • Bootstrap                           │
+│                                                              │
+│  Backend         FastAPI • Node.js                           │
+│                                                              │
+│  Database        MongoDB • PostgreSQL                        │
+│                                                              │
+│  AI / ML         Artificial Intelligence                     │
+│                  Machine Learning • Computer Vision          │
+│                                                              │
+│  IoT             ESP32 • Arduino • MQTT                      │
+│                                                              │
+│  Tools           Git • GitHub • VS Code                      │
+│                                                              │
+│  Deployment      Vercel • Render                             │
+│                                                              │
+│  Interests       Full-Stack • AI • IoT                       │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+</td>
+</tr>
+</table>
 
 ---
-
-
-
 # 🛠️ Technical Skills
 
 ## 💻 Programming Languages
