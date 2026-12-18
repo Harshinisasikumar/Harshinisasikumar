@@ -22,11 +22,15 @@ Building modern applications, exploring intelligent technologies, and transformi
 
 <div align="center">
 
+<div align="center">
+
 # 👩‍💻 HARSHINI V S
 
 ### Full-Stack Developer • AI Enthusiast • Technology Explorer
 
 Building modern web applications, exploring Artificial Intelligence, and turning ideas into real-world solutions. 🚀
+
+</div>
 
 <br>
 
@@ -97,7 +101,6 @@ Building modern web applications, exploring Artificial Intelligence, and turning
 </table>
 
 ---
-
 # 🛠️ Technical Skills
 
 ## 💻 Programming Languages
