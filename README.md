@@ -34,7 +34,7 @@ Building modern web applications, exploring Artificial Intelligence, and turning
 
 <table>
 <tr>
-<td width="35%" align="center" valign="top">
+<td width="45%" align="center" valign="top">
 
 ### HARSHINI V S
 
@@ -42,15 +42,15 @@ Building modern web applications, exploring Artificial Intelligence, and turning
 
 <br>
 
-🎯 Full-Stack Development
+Full-Stack Development
 
-🤖 Artificial Intelligence
+Artificial Intelligence
 
-🧠 Machine Learning
+Machine Learning
 
-👁️ Computer Vision
+Computer Vision
 
-📡 IoT & Embedded Systems
+IoT & Embedded Systems
 
 <br>
 
@@ -224,7 +224,6 @@ A website development project focused on creating an online presence for a baker
 
 ## The Future of Memory and Identity in a Digital World
 
-**Compiler:** P. Harisiva  
 **Co-Compiler:** V. S. Harshini
 
 A collaborative anthology exploring the relationship between memory, identity, and digital technology.
